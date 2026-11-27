@@ -1,6 +1,7 @@
 # LeaseGuard — Cloud-Based Rental Agreement Lifecycle & Dispute Mediation Platform
 
-**Live Application:** _Pending deployment URL (will be updated once live)_
+**Live Application:** https://leaseguard-platform.onrender.com  
+**GitHub Repository:** https://github.com/akifkhan0423/LeaseGuard
 
 LeaseGuard is a full-stack, mobile-responsive platform for rental agreement lifecycle management, cryptographic SHA-256 evidence verification, and human-led Online Dispute Resolution (ODR) with ML Decision Support.
 
