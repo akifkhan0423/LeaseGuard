@@ -88,10 +88,10 @@ Frontend runs at `http://localhost:5173`.
 
 ---
 
-## Production Deployment (Render Blueprint)
-This repository includes a `render.yaml` Blueprint that automatically provisions:
-1. A managed **PostgreSQL** database (`leaseguard-db`, free plan) wired to `DATABASE_URL`.
-2. A **Web Service** (`leaseguard-platform`, free plan) that builds `frontend/dist`, serves the React SPA and Flask REST API from a single origin via `gunicorn`, and auto-redeploys on every push to GitHub.
+## Production Deployment (Render + Neon PostgreSQL)
+This repository includes a `render.yaml` Blueprint for continuous production deployment:
+1. A non-expiring **Neon PostgreSQL** database (`leaseguard-db`, free plan) connected via the `DATABASE_URL` environment variable in Render.
+2. A **Render Web Service** (`leaseguard-platform`, free plan) that builds `frontend/dist`, serves the React SPA and Flask REST API from a single origin via `gunicorn`, and auto-redeploys on every push to GitHub.
 
 ---
 

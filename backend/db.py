@@ -395,7 +395,7 @@ def get_db_connection():
         return psycopg2.connect(
             DATABASE_URL,
             cursor_factory=RealDictCursor,
-            connect_timeout=5
+            connect_timeout=15
         )
     return psycopg2.connect(
         host=DB_HOST,
