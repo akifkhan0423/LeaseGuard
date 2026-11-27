@@ -1,0 +1,47 @@
+# Secrets & Environment
+.env
+backend/.env
+*.env.local
+*.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Editor / OS / Backups
+.DS_Store
+Thumbs.db
+*.bak
+frontend/src/App.jsx.bak
+*.log
+
+# Personal/ad-hoc test uploads (keep core demo evidence files only)
+backend/uploads/WIN_*
+backend/uploads/Screenshot_*
+backend/uploads/HD_wallpaper*
+backend/uploads/blur.*
+
+# Local scratch screenshots & one-off verification artifacts
+after_login.png
+current_page_snap.png
+dashboard_full_view.png
+evidence_preview_verified.png
+login_page_new_hub.png
+mediator_evidence_tab_verified.png
+mediator_sidebar_isolated.png
+modal_docked_footer_verified.png
+new_user_empty_state.png
+no_simulate_role_topbar.png
+screen_*.png
+stat_cards_*.png
+test_*.png

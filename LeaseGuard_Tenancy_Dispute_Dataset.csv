@@ -1,0 +1,41 @@
+Sample_ID,Dispute_Category,Dispute_Narrative_Claim_Text,Precedent_Source,Legal_Significance
+SD-001,Security Deposit,security deposit deduction refund withheld painting charges cleaning fee move out deduction,District Consumer Forum / Bangalore Tenancy Precedents,Deductions for painting without prior condition proof
+SD-002,Security Deposit,landlord refused to return my security deposit after handover and vacating,NCDRC Case Precedent (Consumer Protection),Failure to refund deposit post vacant possession handover
+SD-003,Security Deposit,deposit was cut without providing any bill receipt or inspection notice,Model Tenancy Act (MTA) Section 13,Withholding caution deposit without itemized repair bills
+SD-004,Security Deposit,excessive deduction from deposit for normal wall wear and tear,Karnataka Rent Act Section 21,Deduction for ordinary residential paint aging
+SD-005,Security Deposit,delayed deposit refund exceeding 15 days from move out date,Model Tenancy Act Section 13(2),Statutory breach of 15-day refund timeline
+SD-006,Security Deposit,dispute over deposit forfeiture due to unproven carpet stains,Consumer Grievance Registry,Claim of property damage lacking move-in photo baseline
+SD-007,Security Deposit,withheld caution deposit despite returning keys and cleared utility bills,District Consumer Disputes Forum,Unlawful retention after satisfaction of utility dues
+SD-008,Security Deposit,landlord deducting painting cost of entire apartment from deposit,National Consumer Disputes Redressal Commission,Unilateral repainting cost transfer onto outgoing tenant
+RP-001,Rent Payment,rent payment disagreement monthly rent not received disputed rent increase,Tenancy Tribunal Case Trace,Disputed unnotified rent increment during lease
+RP-002,Rent Payment,tenant failed to pay monthly rent by the 5th due date of calendar month,Standard Lease Agreement Clause 1,Default in contractual monthly payment schedule
+RP-003,Rent Payment,landlord increased rent without 3 months prior written notice as per clause,Model Tenancy Act Section 9,Violation of statutory 90-day rent revision notice
+RP-004,Rent Payment,dispute regarding late payment fee and penalty calculation on monthly rent,Consumer Mediation Forum,Unreasonable compounding of daily late fee penalties
+RP-005,Rent Payment,rent receipt was not issued after bank NEFT transfer,Model Tenancy Act Section 10,Statutory obligation of landlord to deliver written rent receipt
+RP-006,Rent Payment,disagreement on rental arrears and partial payment calculation,District Rent Tribunal Case,Accounting dispute over credited vs outstanding dues
+RP-007,Rent Payment,tenant claimed rent deduction for building maintenance outage,Urban Housing Grievance Board,Withholding rent proportional to loss of essential amenities
+RP-008,Rent Payment,unauthorized rent hike during existing lease lock in period,Model Tenancy Framework,Attempted revision during binding 11-month fixed lock-in
+MN-001,Maintenance,maintenance repair leaking pipe plumbing electrical repair tap broken,Model Tenancy Act Schedule 2,Division of structural vs routine repairs
+MN-002,Maintenance,landlord refused to repair water seepage and bathroom leakage,Civil Court Tenancy Injunction Precedent,Landlord structural maintenance obligation breach
+MN-003,Maintenance,ac and geyser breakdown left unrepaired for three weeks in summer,Consumer Protection Act (Deficiency of Service),Uninhabitable living conditions caused by delayed repair
+MN-004,Maintenance,tenant incurred personal expense for emergency plumbing fix,District Consumer Forum,Reimbursement claim for emergency repairs upon owner default
+MN-005,Maintenance,shared building maintenance charges dispute between owner and tenant,Apartment Owners Association (AOA) Bye-laws,Allocation of capital sinking fund vs operational upkeep
+MN-006,Maintenance,broken water pump causing water shortage landlord unresponsive,State Consumer Commission,Deprivation of essential supply (water access)
+MN-007,Maintenance,sewage backup and drainage blockage repair responsibility disagreement,Municipal Health & Tenancy Regulation,Sanitation and structural drainage repair dispute
+MN-008,Maintenance,ceiling plaster peeling off due to terrace rainwater leakage,Model Tenancy Act Section 15,Major structural weathering responsibility of landlord
+PD-001,Property Damage,property damage broken window tile cracks damaged door wall peeling,District Rent Controller Case Records,Physical structural degradation exceeding normal use
+PD-002,Property Damage,kitchen cabinets destroyed beyond ordinary wear and tear by tenant,Civil Tenancy Dispute Settlement,Tenant negligence resulting in permanent cabinetry ruin
+PD-003,Property Damage,floor marble stained and deep scratches on wooden master bedroom flooring,Arbitration Award (Housing),Permanent aesthetic and surface damage assessment
+PD-004,Property Damage,furniture damage in fully furnished rented apartment,Consumer Mediation Case Report,Depreciation vs negligent destruction of inventoried items
+PD-005,Property Damage,shattered glass balcony door caused during shifting,Rental Insurance Precedent,Accidental transit impact damage responsibility
+PD-006,Property Damage,burnt kitchen countertop due to negligence with stove,Tenancy Tribunal Precedent,Thermal countertop destruction through improper appliance use
+PD-007,Property Damage,drilled unauthorized heavy holes in structural walls causing cracks,Model Tenancy Act Section 18,Structural alteration without landlord written consent
+PD-008,Property Damage,broken sanitary ware and cracked bathroom basin,District Consumer Case,Impact fracture of vitreous china fixtures
+TM-001,Termination,termination notice lease ending vacate notice period eviction without notice,Model Tenancy Act Section 21,Eviction procedures and notice timeline standards
+TM-002,Termination,landlord asked tenant to vacate immediately without 30 days notice,State Rent Control Act,Summary ejection violation of 30-day notice requirement
+TM-003,Termination,tenant broke lease agreement before the 6 month lock in period,Commercial Tenancy Case Precedent,Premature termination penalty and security forfeiture
+TM-004,Termination,early termination penalty and notice period compensation dispute,Consumer Dispute Forum,Quantum of liquidated damages for early lease exit
+TM-005,Termination,dispute over extension of lease after 11 month agreement expiry,Transfer of Property Act Section 106,Holding over vs lawful renewal terms negotiation
+TM-006,Termination,refusal to accept 30 days written notice served via email and speed post,Indian Evidence Act (Electronic Record Notice),Proof of service of valid tenancy termination notice
+TM-007,Termination,lockout and changing of apartment door locks by landlord before lease expiry,High Court Tenancy Ruling on Self-Help Eviction,Illegal dispossession and lockout without due process of law
+TM-008,Termination,unreasonable eviction notice served citing personal family use,Model Tenancy Act Grounds of Repossession,Bona fide requirement standard verification
